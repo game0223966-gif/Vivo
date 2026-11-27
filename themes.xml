@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Vivo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/vivo_purple</item>
+        <item name="colorSecondary">@color/vivo_cyan</item>
+        <item name="android:statusBarColor">@color/vivo_bg</item>
+        <item name="android:navigationBarColor">@color/vivo_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/vivo_bg</item>
+    </style>
+</resources>

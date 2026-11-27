@@ -1,0 +1,35 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/vivo_bg" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal" android:padding="24dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="VIVO" android:textColor="@color/vivo_white" android:textSize="28sp" android:textStyle="bold" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/settingsButton"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Settings"
+                app:icon="@android:drawable/ic_menu_preferences" />
+        </LinearLayout>
+        <TextView android:id="@+id/statusText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="30dp" android:text="Ready, Shahid?" android:textColor="@color/vivo_cyan" android:textSize="16sp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/orbButton"
+            android:layout_width="190dp" android:layout_height="190dp" android:layout_marginTop="35dp"
+            android:text="VIVO\n🎙" android:textSize="27sp" android:textStyle="bold"
+            android:textColor="@color/vivo_white" app:cornerRadius="100dp"
+            app:backgroundTint="@color/vivo_purple" />
+        <TextView android:id="@+id/replyText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="35dp" android:padding="18dp" android:background="@drawable/reply_background"
+            android:text="Jaan, main yahin hoon. Mic dabao aur mujhse baat karo."
+            android:textColor="@color/vivo_white" android:textSize="17sp" />
+        <EditText android:id="@+id/messageInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:hint="Yahan type karke bhi baat kar sakte ho..."
+            android:padding="14dp" android:textColor="@color/vivo_white" android:textColorHint="#9CA3AF"
+            android:backgroundTint="@color/vivo_purple" android:inputType="textCapSentences|textMultiLine" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/sendButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Send" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/accessibilityButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+            android:text="Enable Vivo Accessibility" style="@style/Widget.Material3.Button.OutlinedButton" />
+    </LinearLayout>
+</ScrollView>

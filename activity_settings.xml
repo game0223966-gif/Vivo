@@ -1,0 +1,15 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/vivo_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Vivo Settings" android:textColor="@color/vivo_white" android:textSize="26sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Gemini API Key" android:textColor="@color/vivo_white" />
+        <EditText android:id="@+id/apiKeyInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Paste Google AI Studio API key" android:inputType="textPassword" android:textColor="@color/vivo_white" android:textColorHint="#9CA3AF" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/saveKeyButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Save API Key" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:text="Permissions" android:textColor="@color/vivo_white" android:textSize="18sp" android:textStyle="bold" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/micPermissionButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Microphone permission" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/contactsPermissionButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Contacts permission" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/phonePermissionButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Phone call permission" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/overlayPermissionButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Overlay permission" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/accessibilitySettingsButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Open Accessibility Settings" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Note: Vivo asks before placing calls or sending messages. Android may restrict some background actions." android:textColor="#AAB4CC" />
+    </LinearLayout>
+</ScrollView>
